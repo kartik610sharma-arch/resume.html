@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+#header {
+    color: navy;
+    font-size: 32px;
+}
+
+.card {
+    background-color: lightgray;
+    font-family: Verdana, sans-serif;
+}
+
+.title {
+    color: darkblue;
+    font-size: 22px;
+}
+
+.price {
+    color: green;
+    font-size: 20px;
+}

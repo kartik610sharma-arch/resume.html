@@ -1,0 +1,23 @@
+/* Type Selector */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+/* Header Styling */
+header {
+    background-color: darkred;
+    color: white;
+}
+
+/* Table Header Styling */
+th {
+    background-color: orange;
+    color: white;
+}
+
+/* Caption Styling */
+caption {
+    font-size: 28px;
+    color: darkred;
+}

@@ -1,0 +1,30 @@
+/* Type Selector */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+/* Legend Styling */
+legend {
+    color: darkblue;
+    font-size: 24px;
+}
+
+/* Label Styling */
+label {
+    color: darkgreen;
+    font-size: 18px;
+}
+
+/* ID Selector */
+#name {
+    font-size: 20px;
+    color: darkred;
+}
+
+/* Button Styling */
+button {
+    background-color: navy;
+    color: white;
+    font-size: 18px;
+}
